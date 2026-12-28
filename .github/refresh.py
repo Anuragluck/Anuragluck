@@ -153,9 +153,9 @@ def main():
         errors.append(f"Keeping previous PRs ({exc})")
     try:
         svg, title = scorecard(leetcode())
-        card = f'<a href="{LEET}"><img src="./assets/leetcode.svg" width="100%" alt="{title}" /></a>'
+        card = f'<a href="{LEET}"><img src="./assets/slate-leetcode.svg" width="100%" alt="{title}" /></a>'
         updated = replace_block(doc, "leetcode", card)
-        (ROOT / "assets/leetcode.svg").write_text(svg, encoding="utf-8", newline="\n")
+        (ROOT / "assets/slate-leetcode.svg").write_text(svg, encoding="utf-8", newline="\n")
         doc = updated
     except Exception as exc:
         errors.append(f"Keeping previous LeetCode card ({exc})")

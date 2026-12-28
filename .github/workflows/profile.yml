@@ -29,7 +29,7 @@ jobs:
         run: python3 .github/refresh.py
       - name: Publish changed data
         run: |
-          git add -- README.md assets/leetcode.svg
+          git add -- README.md assets/slate-leetcode.svg
           if ! git diff --cached --quiet; then
             git config user.name 'github-actions[bot]'
             git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
