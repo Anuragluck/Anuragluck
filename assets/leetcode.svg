@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 184" width="960" height="184" role="img">
+<title>LeetCode · 438 solved · 160 easy · 245 medium · 33 hard</title>
+<style>
+text {font-family:Consolas,monospace;font-weight:bold}
+@media (prefers-reduced-motion:no-preference) {
+#runner {animation:run 9s ease-in-out infinite alternate}
+@keyframes run {to {transform:translateX(562px)}}
+}
+</style>
+<rect width="960" height="184" fill="#0a0c0c"/>
+<path d="M49 27L31 45L46 60H61M40 45H64" stroke="#ffcc65" stroke-width="5" fill="none"/>
+<text x="79" y="53" font-size="25" fill="#f5f6f1">LeetCode</text>
+<text x="27" y="123" font-size="68" fill="#bdff53">438</text>
+<text x="184" y="121" fill="#f5f6f1" font-size="21">SOLVED</text>
+<text x="31" y="159" font-size="18" fill="#c3c7c1">@Anuragluck24</text>
+<path d="M293 26V158" stroke="#48514a"/>
+<text x="331" y="65" font-size="22" fill="#bdff53">EASY 160</text>
+<text x="538" y="65" font-size="22" fill="#ffcc65">MEDIUM 245</text>
+<text x="745" y="65" font-size="22" fill="#ff8a9d">HARD 33</text>
+<rect x="331" y="91" width="7" height="24" fill="#bdff53"/>
+<rect x="341" y="91" width="7" height="24" fill="#bdff53"/>
+<rect x="351" y="91" width="7" height="24" fill="#bdff53"/>
+<rect x="361" y="91" width="7" height="24" fill="#bdff53"/>
+<rect x="371" y="91" width="7" height="24" fill="#bdff53"/>
+<rect x="381" y="91" width="7" height="24" fill="#bdff53"/>
+<rect x="391" y="91" width="7" height="24" fill="#bdff53"/>
+<rect x="401" y="91" width="7" height="24" fill="#bdff53"/>
+<rect x="411" y="91" width="7" height="24" fill="#bdff53"/>
+<rect x="421" y="91" width="7" height="24" fill="#bdff53"/>
+<rect x="431" y="91" width="7" height="24" fill="#bdff53"/>
+<rect x="441" y="91" width="7" height="24" fill="#bdff53"/>
+<rect x="451" y="91" width="7" height="24" fill="#bdff53"/>
+<rect x="461" y="91" width="7" height="24" fill="#bdff53"/>
+<rect x="471" y="91" width="7" height="24" fill="#bdff53"/>
+<rect x="481" y="91" width="7" height="24" fill="#bdff53"/>
+<rect x="491" y="91" width="7" height="24" fill="#bdff53"/>
+<rect x="501" y="91" width="7" height="24" fill="#bdff53"/>
+<rect x="511" y="91" width="7" height="24" fill="#bdff53"/>
+<rect x="521" y="91" width="7" height="24" fill="#bdff53"/>
+<rect x="531" y="91" width="7" height="24" fill="#bdff53"/>
+<rect x="541" y="91" width="7" height="24" fill="#bdff53"/>
+<rect x="551" y="91" width="7" height="24" fill="#ffcc65"/>
+<rect x="561" y="91" width="7" height="24" fill="#ffcc65"/>
+<rect x="571" y="91" width="7" height="24" fill="#ffcc65"/>
+<rect x="581" y="91" width="7" height="24" fill="#ffcc65"/>
+<rect x="591" y="91" width="7" height="24" fill="#ffcc65"/>
+<rect x="601" y="91" width="7" height="24" fill="#ffcc65"/>
+<rect x="611" y="91" width="7" height="24" fill="#ffcc65"/>
+<rect x="621" y="91" width="7" height="24" fill="#ffcc65"/>
+<rect x="631" y="91" width="7" height="24" fill="#ffcc65"/>
+<rect x="641" y="91" width="7" height="24" fill="#ffcc65"/>
+<rect x="651" y="91" width="7" height="24" fill="#ffcc65"/>
+<rect x="661" y="91" width="7" height="24" fill="#ffcc65"/>
+<rect x="671" y="91" width="7" height="24" fill="#ffcc65"/>
+<rect x="681" y="91" width="7" height="24" fill="#ffcc65"/>
+<rect x="691" y="91" width="7" height="24" fill="#ffcc65"/>
+<rect x="701" y="91" width="7" height="24" fill="#ffcc65"/>
+<rect x="711" y="91" width="7" height="24" fill="#ffcc65"/>
+<rect x="721" y="91" width="7" height="24" fill="#ffcc65"/>
+<rect x="731" y="91" width="7" height="24" fill="#ffcc65"/>
+<rect x="741" y="91" width="7" height="24" fill="#ffcc65"/>
+<rect x="751" y="91" width="7" height="24" fill="#ffcc65"/>
+<rect x="761" y="91" width="7" height="24" fill="#ffcc65"/>
+<rect x="771" y="91" width="7" height="24" fill="#ffcc65"/>
+<rect x="781" y="91" width="7" height="24" fill="#ffcc65"/>
+<rect x="791" y="91" width="7" height="24" fill="#ffcc65"/>
+<rect x="801" y="91" width="7" height="24" fill="#ffcc65"/>
+<rect x="811" y="91" width="7" height="24" fill="#ffcc65"/>
+<rect x="821" y="91" width="7" height="24" fill="#ffcc65"/>
+<rect x="831" y="91" width="7" height="24" fill="#ffcc65"/>
+<rect x="841" y="91" width="7" height="24" fill="#ffcc65"/>
+<rect x="851" y="91" width="7" height="24" fill="#ffcc65"/>
+<rect x="861" y="91" width="7" height="24" fill="#ffcc65"/>
+<rect x="871" y="91" width="7" height="24" fill="#ffcc65"/>
+<rect x="881" y="91" width="7" height="24" fill="#ff8a9d"/>
+<rect x="891" y="91" width="7" height="24" fill="#ff8a9d"/>
+<rect x="901" y="91" width="7" height="24" fill="#ff8a9d"/>
+<rect x="911" y="91" width="7" height="24" fill="#ff8a9d"/>
+<rect x="921" y="91" width="7" height="24" fill="#ff8a9d"/>
+<path d="M331 154H928" stroke="#465047" stroke-width="2" stroke-dasharray="4 6"/>
+<g id="runner">
+<path transform="translate(331 128) scale(3)" fill="#f5f6f1" fill-rule="evenodd" d="M2 0h7v1h2v5H9v2H7V6H4v2H2V6H0V1h2ZM2 2v2h2V2ZM7 2v2h2V2Z"/>
+</g></svg>

@@ -1,66 +1,71 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Anuragluck/Anuragluck/main/photo_2026-10-07_01-21-14.jpg" alt="Anurag's profile banner" width="100%" />
+  <img src="https://raw.githubusercontent.com/Anuragluck/Anuragluck/main/photo_2026-10-07_01-21-14.jpg" alt="Two pixelated hands reaching through a PROJECT.EXE window" width="100%" /><br />
+  <img src="./assets/identity.svg" alt="Anurag Tiwari · AI systems, applied ML and open source" width="100%" />
 </p>
-## 👋 About Me
 
-**AI/ML Engineer | Multi-Agent Systems | LLM Applications**
+<p align="center">
+  <b>Electronics &amp; Communication Engineering · BIT Mesra · Class of 2028</b><br />
+  <a href="https://www.linkedin.com/in/anurag-tiwari-ai/"><b>LinkedIn ↗</b></a> &nbsp; · &nbsp;
+  <a href="https://leetcode.com/u/Anuragluck24/"><b>LeetCode ↗</b></a> &nbsp; · &nbsp;
+  <a href="https://github.com/search?type=pullrequests&amp;q=is%3Apr+author%3AAnuragluck+repo%3Asympy%2Fsympy+repo%3Aapache%2Fnuttx+repo%3Aapache%2Fnuttx-apps"><b>Pull requests ↗</b></a>
+</p>
 
-AI/ML engineer focused on multi-agent systems, LLM applications, and applied machine learning. I enjoy exploring ideas through experimentation and turning them into practical tools with clear, measurable outcomes.
+I build tools that decide when an AI agent can act and when it needs to ask. Two questions behind my recent work are **“Can this agent spend my money?”** and **“Does this patch break a rule we agreed on?”**
 
-### Selected work
+<img src="./assets/upstream.svg" width="100%" alt="01 · Open source" />
 
-- **[AI Hedge Fund](https://github.com/Anuragluck/Ai-Hedge-Fund)** — LangGraph-based, three-agent stock analysis with six configurable risk controls, audit trails, and **22/22 passing tests**; benchmarked across 24 ticker and market cases.
-- **[Customer Churn Analytics Platform](https://github.com/Anuragluck/Customer-churn-analytics-platform..)** — XGBoost model with **86%+ accuracy** across 7,043 records, SHAP explanations, PostgreSQL scoring, and Streamlit, Tableau, and Power BI dashboards.
-- **Medical Diagnosis Project** — Compared four models across 10,000+ records, reaching **89% accuracy**, with a Streamlit app and PostgreSQL.
+In **Apache NuttX**, a failed write could turn `ABCDEF` into `ABABCDEF`. My fix keeps only the unwritten bytes for the retry. In **SymPy**, I work on exact geometry and symbolic integration.
 
-Currently pursuing a B.Tech in Electronics & Communication Engineering at **BIT Mesra** (2024–2028).
+<!-- prs:start -->
 
-## 🌐 Socials
+| Merged · 02 | Change |
+| :--- | :--- |
+| **[Apache NuttX #24113](https://github.com/apache/nuttx/pull/24113)** | Prevent duplicate bytes when `fflush()` retries a partial write |
+| **[SymPy #31896](https://github.com/sympy/sympy/pull/31896)** | Compare squared distances to keep closest and farthest point searches exact |
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/anurag-tiwari-ai/)
-[![GitHub](https://img.shields.io/badge/GitHub-Anuragluck-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Anuragluck)
+| In review · 04 | Change |
+| :--- | :--- |
+| **[SymPy #32022](https://github.com/sympy/sympy/pull/32022)** | Preserve the correct center and orientation when scaling a regular polygon |
+| **[SymPy #32015](https://github.com/sympy/sympy/pull/32015)** | Fix affine rank for points with tiny exact coordinates |
+| **[Apache NuttX Apps #4473](https://github.com/apache/nuttx-apps/pull/4473)** | Test that a failed flush delivers each byte exactly once on retry |
+| **[SymPy #31914](https://github.com/sympy/sympy/pull/31914)** | Simplify symbolic integration by solving for coefficients in smaller algebraic fields |
 
-## 💻 Tech Stack
+<!-- prs:end -->
 
-**Languages**  
-![C](https://img.shields.io/badge/C-394D8A?style=for-the-badge&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge)
+<img src="./assets/projects.svg" width="100%" alt="02 · Selected work" />
 
-**AI, ML & LLMs**  
-![Machine Learning](https://img.shields.io/badge/Machine_Learning-6A5ACD?style=for-the-badge)
-![Deep Learning](https://img.shields.io/badge/Deep_Learning-7B61A8?style=for-the-badge)
-![NLP](https://img.shields.io/badge/NLP-8A5CF6?style=for-the-badge)
-![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge)
-![XGBoost](https://img.shields.io/badge/XGBoost-EC6B2D?style=for-the-badge)
-![SHAP](https://img.shields.io/badge/SHAP-6B7280?style=for-the-badge)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![Groq API](https://img.shields.io/badge/Groq_API-F55036?style=for-the-badge)
-![OpenAI API](https://img.shields.io/badge/OpenAI_API-412991?style=for-the-badge&logo=openai&logoColor=white)
+<table>
+  <tr>
+    <td align="center" width="80"><a href="https://github.com/Anuragluck/LEASH-Spending-Firewall-for-AI-agents"><img src="./assets/leash.svg" alt="" width="54" /></a></td>
+    <td><b><a href="https://github.com/Anuragluck/LEASH-Spending-Firewall-for-AI-agents">Leash ↗</a></b> &nbsp; <sub>PayPal AI Hackathon · 2026</sub><br />Checks an agent’s cart against signed spending limits before PayPal sees a payment. It can approve, block, or ask a person to decide.<br /><code>MCP</code> <code>FastAPI</code> <code>XGBoost</code> <code>PayPal</code></td>
+  </tr>
+  <tr>
+    <td align="center" width="80"><a href="https://github.com/Anuragluck/SpecFirewall"><img src="./assets/spec.svg" alt="" width="54" /></a></td>
+    <td><b><a href="https://github.com/Anuragluck/SpecFirewall">SpecFirewall ↗</a></b> &nbsp; <sub>Atlassian Codegeist · 2026</sub><br />Turns architecture decisions in Confluence into Bitbucket merge checks. Each finding points to the offending line and quotes the rule it breaks.<br /><code>Forge</code> <code>Jira</code> <code>MCP</code> <code>PostgreSQL</code></td>
+  </tr>
+  <tr>
+    <td align="center" width="80"><a href="https://github.com/Anuragluck/Ai-Hedge-Fund"><img src="./assets/fund.svg" alt="" width="54" /></a></td>
+    <td><b><a href="https://github.com/Anuragluck/Ai-Hedge-Fund">AI Hedge Fund ↗</a></b> &nbsp; <sub>Simulation</sub><br />Combines stock research, news analysis and order limits. I compared strategies across 156 monthly decisions in a <a href="https://github.com/Anuragluck/Ai-Hedge-Fund/blob/main/results/2026-12-16/tournament/README.md">walk-forward study</a>.<br /><code>Python</code> <code>LangGraph</code> <code>Backtesting</code></td>
+  </tr>
+  <tr>
+    <td align="center" width="80"><a href="https://github.com/Anuragluck/SentinelOps"><img src="./assets/ops.svg" alt="" width="54" /></a></td>
+    <td><b><a href="https://github.com/Anuragluck/SentinelOps">SentinelOps ↗</a></b> &nbsp; <sub>Cloud triage prototype</sub><br />Searches runbooks to explain an alert, cites the evidence and checks proposed commands against a safety policy. Optional cloud integrations add telemetry.<br /><code>Google ADK</code> <code>BigQuery</code> <code>BM25</code> <code>FastAPI</code></td>
+  </tr>
+  <tr>
+    <td align="center" width="80"><a href="https://github.com/Anuragluck/Customer-churn-analytics-platform.."><img src="./assets/churn.svg" alt="" width="54" /></a></td>
+    <td><b><a href="https://github.com/Anuragluck/Customer-churn-analytics-platform..">Customer Churn Detection ↗</a></b><br />Compared two models on 7,043 telecom records. XGBoost was more accurate, but logistic regression caught more churners. The app explains individual predictions with SHAP.<br /><code>XGBoost</code> <code>SHAP</code> <code>PostgreSQL</code> <code>Streamlit</code></td>
+  </tr>
+</table>
 
-**Data, Apps & Visualization**  
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
-![Pydantic](https://img.shields.io/badge/Pydantic-E92063?style=for-the-badge)
-![yfinance](https://img.shields.io/badge/yfinance-6D9F3A?style=for-the-badge)
-![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=111111)
+<img src="./assets/tools.svg" width="100%" alt="03 · Toolkit" />
 
-**Databases & Tools**  
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+**Languages** &nbsp; `Python` `C` `C++` `SQL` `TypeScript`<br />
+**Agents & retrieval** &nbsp; `LangGraph` `MCP` `Google ADK` `BM25` `pgvector`<br />
+**Machine learning** &nbsp; `scikit-learn` `XGBoost` `SHAP` `pandas` `NumPy`<br />
+**Apps & infrastructure** &nbsp; `FastAPI` `React` `PostgreSQL` `Docker` `GitHub Actions`
 
----
+<!-- leetcode:start -->
 
-<div align="center">
-  <sub>Building thoughtful AI systems, one measurable improvement at a time.</sub>
-</div>
+<a href="https://leetcode.com/u/Anuragluck24/"><img src="./assets/leetcode.svg" width="100%" alt="LeetCode · 438 solved · 160 easy · 245 medium · 33 hard" /></a>
+
+<!-- leetcode:end -->

@@ -1,0 +1,41 @@
+name: Refresh public profile
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/refresh.py'
+      - '.github/workflows/profile.yml'
+  schedule:
+    - cron: '27 3 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-refresh
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+      - name: Fetch public activity
+        id: fetch
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 .github/refresh.py
+      - name: Publish changed data
+        run: |
+          git add -- README.md assets/leetcode.svg
+          if ! git diff --cached --quiet; then
+            git config user.name 'github-actions[bot]'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git commit -m 'Refresh open source and LeetCode activity'
+            git push
+          fi
+      - name: Flag incomplete data
+        if: steps.fetch.outcome == 'failure'
+        run: exit 1
