@@ -1,6 +1,6 @@
 <p align="center">
   <img src="https://raw.githubusercontent.com/Anuragluck/Anuragluck/main/photo_2026-10-07_01-21-14.jpg" alt="Two pixelated hands reaching through a PROJECT.EXE window" width="100%" /><br />
-  <img src="./assets/steel-identity.svg" alt="Anurag Tiwari · Multi-agent systems, applied ML and open source" width="100%" />
+  <img src="./assets/steel-identity-security.svg" alt="Anurag Tiwari · Multi-agent systems, applied ML and AI security" width="100%" />
 </p>
 
 <p align="center">
