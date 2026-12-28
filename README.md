@@ -9,7 +9,7 @@
   <a href="https://leetcode.com/u/Anuragluck24/"><b>LeetCode</b></a>
 </p>
 
-<img src="./assets/slate-01-selected-work.svg" width="100%" alt="01 · Selected Work" />
+<img src="./assets/slate-01-projects.svg" width="100%" alt="01 · Projects" />
 
 <table>
   <tr>
