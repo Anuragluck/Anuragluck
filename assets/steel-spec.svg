@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="72" height="72" viewBox="0 0 72 72" role="img">
 <title>spec</title>
 <defs>
-  <linearGradient id="slate" x2="1" y2="0.5"><stop stop-color="#090c11"/><stop offset="0.68" stop-color="#121a25"/><stop offset="1" stop-color="#0b1017"/></linearGradient>
+  <linearGradient id="slate" x2="1" y2="0.5"><stop stop-color="#0b101b"/><stop offset="0.68" stop-color="#2c244a"/><stop offset="1" stop-color="#0b1017"/></linearGradient>
   <linearGradient id="alloy" x2=".7" y2="1"><stop stop-color="#6884ad"/><stop offset=".28" stop-color="#eef1f6"/><stop offset=".6" stop-color="#839bb9"/><stop offset=".84" stop-color="#ccd6e1"/><stop offset="1" stop-color="#939fc4"/></linearGradient>
   <linearGradient id="silver" x2="1" y2=".3"><stop stop-color="#fcfdff"/><stop offset=".47" stop-color="#e6ebf2"/><stop offset="1" stop-color="#a6bce6"/></linearGradient>
   <pattern id="weave" width="7" height="7" patternUnits="userSpaceOnUse"><path d="M-1 1l2 -2M0 7l7 -7M6 8l2 -2" stroke="#e1eaff" stroke-opacity=".042"/></pattern>
   <pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse"><path d="M22 0H0V22" stroke="#7c96af" stroke-opacity=".18" fill="none"/></pattern>
-</defs><rect x="1" y="1" width="70" height="70" rx="15" fill="url(#slate)" stroke="#364454" stroke-width="2"/><rect width="72" height="72" rx="16" fill="url(#weave)"/><path d="M21 16h20l10 10v13M41 16v11h10M21 16v40h15M28 34h12M28 41h7" fill="none" stroke="#ecf0f5" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="48" cy="49" r="10" stroke="#a9b9cf" stroke-width="2.3" fill="none"/><path d="M43 49l3 3 6 -7" fill="none" stroke="#93abd9" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+</defs><rect x="1" y="1" width="70" height="70" rx="15" fill="url(#slate)" stroke="#5e5285" stroke-width="2"/><rect width="72" height="72" rx="16" fill="url(#weave)"/><path d="M21 16h20l10 10v13M41 16v11h10M21 16v40h15M28 34h12M28 41h7" fill="none" stroke="#d8d0ff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="48" cy="49" r="10" stroke="#a9b9cf" stroke-width="2.3" fill="none"/><path d="M43 49l3 3 6 -7" fill="none" stroke="#b494ff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>

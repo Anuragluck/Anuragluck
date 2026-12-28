@@ -98,7 +98,7 @@ def scorecard(counts):
     if not all(type(x) is int and x >= 0 for x in values) or not total or sum(values[1:]) != total:
         raise ValueError("Incomplete problem counts")
     title = f"LeetCode · {total} solved · {easy} easy · {medium} medium · {hard} hard"
-    colors = ("#89c1c5", "#a0b4df", "#c4a4cb")
+    colors = ("#58d4bc", "#f3b46b", "#f08599")
     segments = ""
     for i in range(60):
         pos = (i + .5) * total / 60
@@ -121,7 +121,7 @@ text {{font-family:"Segoe UI","Helvetica Neue",Arial,sans-serif;font-weight:600;
 </defs>
 <rect width="960" height="184" fill="url(#slate)"/>
 <rect width="960" height="184" fill="url(#weave)"/>
-<path d="M53 25L33 45L46 58H60" stroke="#93abd9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M53 25L33 45L46 58H60" stroke="#f3b46b" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
 <path d="M46 45H63" stroke="#ecf0f5" stroke-width="4" stroke-linecap="round"/>
 <text x="79" y="53" font-size="25" fill="#ecf0f5">LeetCode</text>
 <text x="27" y="123" font-size="63" fill="#ecf0f5">{total}</text>
@@ -130,7 +130,7 @@ text {{font-family:"Segoe UI","Helvetica Neue",Arial,sans-serif;font-weight:600;
 <path d="M293 26V158" stroke="#43505f"/>
 {labels}{segments}<path d="M331 143H928" stroke="#47566a" stroke-width="1"/>
 <g id="runner">
-<path d="M339 136l7 7 -7 7 -7 -7Z" fill="#121a25" stroke="#93abd9" stroke-width="2"/>
+<path d="M339 136l7 7 -7 7 -7 -7Z" fill="#121a25" stroke="#f3b46b" stroke-width="2"/>
 </g></svg>
 """, title
 
@@ -153,9 +153,9 @@ def main():
         errors.append(f"Keeping previous PRs ({exc})")
     try:
         svg, title = scorecard(leetcode())
-        card = f'<a href="{LEET}"><img src="./assets/slate-leetcode.svg" width="100%" alt="{title}" /></a>'
+        card = f'<a href="{LEET}"><img src="./assets/steel-leetcode.svg" width="100%" alt="{title}" /></a>'
         updated = replace_block(doc, "leetcode", card)
-        (ROOT / "assets/slate-leetcode.svg").write_text(svg, encoding="utf-8", newline="\n")
+        (ROOT / "assets/steel-leetcode.svg").write_text(svg, encoding="utf-8", newline="\n")
         doc = updated
     except Exception as exc:
         errors.append(f"Keeping previous LeetCode card ({exc})")
