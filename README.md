@@ -1,20 +1,40 @@
 <p align="center">
   <img src="https://raw.githubusercontent.com/Anuragluck/Anuragluck/main/photo_2026-10-07_01-21-14.jpg" alt="Two pixelated hands reaching through a PROJECT.EXE window" width="100%" /><br />
-  <img src="./assets/identity.svg" alt="Anurag Tiwari · AI systems, applied ML and open source" width="100%" />
+  <img src="./assets/identity.svg" alt="Anurag Tiwari · Multi-agent systems, applied ML and open source" width="100%" />
 </p>
 
 <p align="center">
   <b>Electronics &amp; Communication Engineering · BIT Mesra · Class of 2028</b><br />
   <a href="https://www.linkedin.com/in/anurag-tiwari-ai/"><b>LinkedIn ↗</b></a> &nbsp; · &nbsp;
-  <a href="https://leetcode.com/u/Anuragluck24/"><b>LeetCode ↗</b></a> &nbsp; · &nbsp;
-  <a href="https://github.com/search?type=pullrequests&amp;q=is%3Apr+author%3AAnuragluck+repo%3Asympy%2Fsympy+repo%3Aapache%2Fnuttx+repo%3Aapache%2Fnuttx-apps"><b>Pull requests ↗</b></a>
+  <a href="https://leetcode.com/u/Anuragluck24/"><b>LeetCode ↗</b></a>
 </p>
 
-I build tools that decide when an AI agent can act and when it needs to ask. Two questions behind my recent work are **“Can this agent spend my money?”** and **“Does this patch break a rule we agreed on?”**
+<img src="./assets/projects.svg" width="100%" alt="01 · Selected work" />
 
-<img src="./assets/upstream.svg" width="100%" alt="01 · Open source" />
+<table>
+  <tr>
+    <td align="center" width="80"><a href="https://github.com/Anuragluck/LEASH-Spending-Firewall-for-AI-agents"><img src="./assets/leash.svg" alt="" width="54" /></a></td>
+    <td><b><a href="https://github.com/Anuragluck/LEASH-Spending-Firewall-for-AI-agents">Leash ↗</a></b> &nbsp; <sub>PayPal AI Hackathon · 2026</sub><br />Enforces signed spending limits on AI agent payments. Policy checks and anomaly detection determine which transactions need human approval before PayPal processes them.<br /><code>MCP</code> <code>FastAPI</code> <code>XGBoost</code> <code>PayPal</code></td>
+  </tr>
+  <tr>
+    <td align="center" width="80"><a href="https://github.com/Anuragluck/SpecFirewall"><img src="./assets/spec.svg" alt="" width="54" /></a></td>
+    <td><b><a href="https://github.com/Anuragluck/SpecFirewall">SpecFirewall ↗</a></b> &nbsp; <sub>Atlassian Codegeist · 2026</sub><br />Converts architecture decision records in Confluence into automated Bitbucket merge checks. Each violation links a line of code to the exact rule it breaks.<br /><code>Forge</code> <code>Jira</code> <code>MCP</code> <code>PostgreSQL</code></td>
+  </tr>
+  <tr>
+    <td align="center" width="80"><a href="https://github.com/Anuragluck/Ai-Hedge-Fund"><img src="./assets/fund.svg" alt="" width="54" /></a></td>
+    <td><b><a href="https://github.com/Anuragluck/Ai-Hedge-Fund">AI Hedge Fund ↗</a></b> &nbsp; <sub>Simulation</sub><br />Orchestrates stock research, news analysis and portfolio risk checks with LangGraph. A <a href="https://github.com/Anuragluck/Ai-Hedge-Fund/blob/main/results/2026-12-16/tournament/README.md">walk-forward backtest</a> compares strategies across 156 monthly decisions.<br /><code>Python</code> <code>LangGraph</code> <code>Backtesting</code></td>
+  </tr>
+  <tr>
+    <td align="center" width="80"><a href="https://github.com/Anuragluck/SentinelOps"><img src="./assets/ops.svg" alt="" width="54" /></a></td>
+    <td><b><a href="https://github.com/Anuragluck/SentinelOps">SentinelOps ↗</a></b> &nbsp; <sub>Cloud triage prototype</sub><br />Combines runbook search with optional BigQuery telemetry to generate incident reports with citations. A policy engine checks each proposed command.<br /><code>Google ADK</code> <code>BigQuery</code> <code>BM25</code> <code>FastAPI</code></td>
+  </tr>
+  <tr>
+    <td align="center" width="80"><a href="https://github.com/Anuragluck/Customer-churn-analytics-platform.."><img src="./assets/churn.svg" alt="" width="54" /></a></td>
+    <td><b><a href="https://github.com/Anuragluck/Customer-churn-analytics-platform..">Customer Churn Detection ↗</a></b><br />Compares XGBoost and logistic regression on 7,043 telecom records. XGBoost led on accuracy, while logistic regression achieved higher churn recall. SHAP explains individual predictions.<br /><code>XGBoost</code> <code>SHAP</code> <code>PostgreSQL</code> <code>Streamlit</code></td>
+  </tr>
+</table>
 
-In **Apache NuttX**, a failed write could turn `ABCDEF` into `ABABCDEF`. My fix keeps only the unwritten bytes for the retry. In **SymPy**, I work on exact geometry and symbolic integration.
+<img src="./assets/upstream.svg" width="100%" alt="02 · Open source" />
 
 <!-- prs:start -->
 
@@ -32,37 +52,15 @@ In **Apache NuttX**, a failed write could turn `ABCDEF` into `ABABCDEF`. My fix 
 
 <!-- prs:end -->
 
-<img src="./assets/projects.svg" width="100%" alt="02 · Selected work" />
-
-<table>
-  <tr>
-    <td align="center" width="80"><a href="https://github.com/Anuragluck/LEASH-Spending-Firewall-for-AI-agents"><img src="./assets/leash.svg" alt="" width="54" /></a></td>
-    <td><b><a href="https://github.com/Anuragluck/LEASH-Spending-Firewall-for-AI-agents">Leash ↗</a></b> &nbsp; <sub>PayPal AI Hackathon · 2026</sub><br />Checks an agent’s cart against signed spending limits before PayPal sees a payment. It can approve, block, or ask a person to decide.<br /><code>MCP</code> <code>FastAPI</code> <code>XGBoost</code> <code>PayPal</code></td>
-  </tr>
-  <tr>
-    <td align="center" width="80"><a href="https://github.com/Anuragluck/SpecFirewall"><img src="./assets/spec.svg" alt="" width="54" /></a></td>
-    <td><b><a href="https://github.com/Anuragluck/SpecFirewall">SpecFirewall ↗</a></b> &nbsp; <sub>Atlassian Codegeist · 2026</sub><br />Turns architecture decisions in Confluence into Bitbucket merge checks. Each finding points to the offending line and quotes the rule it breaks.<br /><code>Forge</code> <code>Jira</code> <code>MCP</code> <code>PostgreSQL</code></td>
-  </tr>
-  <tr>
-    <td align="center" width="80"><a href="https://github.com/Anuragluck/Ai-Hedge-Fund"><img src="./assets/fund.svg" alt="" width="54" /></a></td>
-    <td><b><a href="https://github.com/Anuragluck/Ai-Hedge-Fund">AI Hedge Fund ↗</a></b> &nbsp; <sub>Simulation</sub><br />Combines stock research, news analysis and order limits. I compared strategies across 156 monthly decisions in a <a href="https://github.com/Anuragluck/Ai-Hedge-Fund/blob/main/results/2026-12-16/tournament/README.md">walk-forward study</a>.<br /><code>Python</code> <code>LangGraph</code> <code>Backtesting</code></td>
-  </tr>
-  <tr>
-    <td align="center" width="80"><a href="https://github.com/Anuragluck/SentinelOps"><img src="./assets/ops.svg" alt="" width="54" /></a></td>
-    <td><b><a href="https://github.com/Anuragluck/SentinelOps">SentinelOps ↗</a></b> &nbsp; <sub>Cloud triage prototype</sub><br />Searches runbooks to explain an alert, cites the evidence and checks proposed commands against a safety policy. Optional cloud integrations add telemetry.<br /><code>Google ADK</code> <code>BigQuery</code> <code>BM25</code> <code>FastAPI</code></td>
-  </tr>
-  <tr>
-    <td align="center" width="80"><a href="https://github.com/Anuragluck/Customer-churn-analytics-platform.."><img src="./assets/churn.svg" alt="" width="54" /></a></td>
-    <td><b><a href="https://github.com/Anuragluck/Customer-churn-analytics-platform..">Customer Churn Detection ↗</a></b><br />Compared two models on 7,043 telecom records. XGBoost was more accurate, but logistic regression caught more churners. The app explains individual predictions with SHAP.<br /><code>XGBoost</code> <code>SHAP</code> <code>PostgreSQL</code> <code>Streamlit</code></td>
-  </tr>
-</table>
-
 <img src="./assets/tools.svg" width="100%" alt="03 · Toolkit" />
 
-**Languages** &nbsp; `Python` `C` `C++` `SQL` `TypeScript`<br />
-**Agents & retrieval** &nbsp; `LangGraph` `MCP` `Google ADK` `BM25` `pgvector`<br />
-**Machine learning** &nbsp; `scikit-learn` `XGBoost` `SHAP` `pandas` `NumPy`<br />
-**Apps & infrastructure** &nbsp; `FastAPI` `React` `PostgreSQL` `Docker` `GitHub Actions`
+<table>
+  <tr><td><b>Languages</b></td><td>Python · C · C++ · SQL · TypeScript</td></tr>
+  <tr><td><b>AI agents &amp; retrieval</b></td><td>LangGraph · Google ADK · MCP · Hybrid search · BM25 · pgvector</td></tr>
+  <tr><td><b>Machine learning</b></td><td>scikit-learn · XGBoost · SHAP · pandas · NumPy</td></tr>
+  <tr><td><b>Systems &amp; testing</b></td><td>Apache NuttX · libc · SymPy · pytest · Regression testing</td></tr>
+  <tr><td><b>Apps &amp; infrastructure</b></td><td>FastAPI · React · PostgreSQL · BigQuery · Docker · GitHub Actions</td></tr>
+</table>
 
 <!-- leetcode:start -->
 

@@ -98,7 +98,7 @@ def scorecard(counts):
     if not all(type(x) is int and x >= 0 for x in values) or not total or sum(values[1:]) != total:
         raise ValueError("Incomplete problem counts")
     title = f"LeetCode · {total} solved · {easy} easy · {medium} medium · {hard} hard"
-    colors = ("#bdff53", "#ffcc65", "#ff8a9d")
+    colors = ("#89c1c5", "#a0b4df", "#c4a4cb")
     segments = ""
     for i in range(60):
         pos = (i + .5) * total / 60
@@ -109,22 +109,28 @@ def scorecard(counts):
     return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 184" width="960" height="184" role="img">
 <title>{title}</title>
 <style>
-text {{font-family:Consolas,monospace;font-weight:bold}}
+text {{font-family:"Segoe UI","Helvetica Neue",Arial,sans-serif;font-weight:600;letter-spacing:.6px}}
 @media (prefers-reduced-motion:no-preference) {{
-#runner {{animation:run 9s ease-in-out infinite alternate}}
-@keyframes run {{to {{transform:translateX(562px)}}}}
+#runner {{animation:run 14s ease-in-out infinite alternate}}
+@keyframes run {{to {{transform:translateX(581px)}}}}
 }}
 </style>
-<rect width="960" height="184" fill="#0a0c0c"/>
-<path d="M49 27L31 45L46 60H61M40 45H64" stroke="#ffcc65" stroke-width="5" fill="none"/>
-<text x="79" y="53" font-size="25" fill="#f5f6f1">LeetCode</text>
-<text x="27" y="123" font-size="68" fill="#bdff53">{total}</text>
-<text x="184" y="121" fill="#f5f6f1" font-size="21">SOLVED</text>
-<text x="31" y="159" font-size="18" fill="#c3c7c1">@Anuragluck24</text>
-<path d="M293 26V158" stroke="#48514a"/>
-{labels}{segments}<path d="M331 154H928" stroke="#465047" stroke-width="2" stroke-dasharray="4 6"/>
+<defs>
+  <linearGradient id="slate" x2="1" y2=".5"><stop stop-color="#090c11"/><stop offset=".68" stop-color="#121a25"/><stop offset="1" stop-color="#0b1017"/></linearGradient>
+  <pattern id="weave" width="7" height="7" patternUnits="userSpaceOnUse"><path d="M-1 1l2 -2M0 7l7 -7M6 8l2 -2" stroke="#e1eaff" stroke-opacity=".042"/></pattern>
+</defs>
+<rect width="960" height="184" fill="url(#slate)"/>
+<rect width="960" height="184" fill="url(#weave)"/>
+<path d="M53 25L33 45L46 58H60" stroke="#93abd9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M46 45H63" stroke="#ecf0f5" stroke-width="4" stroke-linecap="round"/>
+<text x="79" y="53" font-size="25" fill="#ecf0f5">LeetCode</text>
+<text x="27" y="123" font-size="63" fill="#ecf0f5">{total}</text>
+<text x="262" y="121" text-anchor="end" fill="#a0b4df" font-size="19">SOLVED</text>
+<text x="31" y="159" font-size="18" fill="#9eb5cf">@Anuragluck24</text>
+<path d="M293 26V158" stroke="#43505f"/>
+{labels}{segments}<path d="M331 143H928" stroke="#47566a" stroke-width="1"/>
 <g id="runner">
-<path transform="translate(331 128) scale(3)" fill="#f5f6f1" fill-rule="evenodd" d="M2 0h7v1h2v5H9v2H7V6H4v2H2V6H0V1h2ZM2 2v2h2V2ZM7 2v2h2V2Z"/>
+<path d="M339 136l7 7 -7 7 -7 -7Z" fill="#121a25" stroke="#93abd9" stroke-width="2"/>
 </g></svg>
 """, title
 
