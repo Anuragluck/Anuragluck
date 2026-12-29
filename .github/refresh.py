@@ -12,12 +12,14 @@ ROOT = Path(__file__).resolve().parents[1]
 REPOS = {"apache/nuttx": "Apache NuttX", "apache/nuttx-apps": "Apache NuttX Apps",
          "sympy/sympy": "SymPy"}
 TITLES = {
-    ("apache/nuttx", 24113): "Prevent duplicate bytes when `fflush()` retries a partial write",
-    ("sympy/sympy", 31896): "Compare squared distances to keep closest and farthest point searches exact",
-    ("apache/nuttx-apps", 4473): "Test that a failed flush delivers each byte exactly once on retry",
-    ("sympy/sympy", 32022): "Preserve the correct center and orientation when scaling a regular polygon",
-    ("sympy/sympy", 32015): "Fix affine rank for points with tiny exact coordinates",
-    ("sympy/sympy", 31914): "Simplify symbolic integration by solving for coefficients in smaller algebraic fields",
+    ("apache/nuttx", 24113): "Compacted the residual stdio buffer with `memmove()` and reset `fs_bufpos` after partial writes, preserving retry state across `fflush()` and `fclose()` failures.",
+    ("apache/nuttx-apps", 4473): "Added a `fopencookie()` regression test with a constrained write callback that injects `EAGAIN` after partial progress and verifies byte-exact delivery on retry.",
+    ("sympy/sympy", 31896): "Reworked sweep-line pruning and rotating-calipers comparisons to use exact squared distances, with symbolic tie handling and preservation of original point representations.",
+    ("sympy/sympy", 32022): "Corrected `RegularPolygon.scale()` to transform the center around the reference point and preserve vertex traversal under negative uniform scaling through rotation adjustment.",
+    ("sympy/sympy", 32015): "Removed tolerance-based zero classification from `Point.affine_rank()` and normalized retained floating-point coordinates to exact rationals before matrix rank evaluation.",
+    ("sympy/sympy", 32068): "Extracted shared coordinate normalization and affine-rank helpers for `Point.is_concyclic()`, eliminating intermediate floating-point roundoff during coplanarity checks and matrix reduction.",
+    ("sympy/sympy", 31914): "Introduced bounded algebraic-field selection in `heurisch` to solve coefficient systems over compact domains, retaining `EX` fallback when extension construction exceeds the degree limit.",
+    ("sympy/sympy", 32082): "Scoped a NumPy dependency constraint to the TensorFlow CI job, preventing import-time `_tf_api_names` metadata failures during test collection while preserving other workflow environments.",
 }
 LEET = "https://leetcode.com/u/Anuragluck24/"
 
