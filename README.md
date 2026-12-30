@@ -38,19 +38,25 @@
 
 <!-- prs:start -->
 
-| Merged · 05 | Change |
+| Merged · 06 | Change |
 | :--- | :--- |
+| **[SymPy #32082](https://github.com/sympy/sympy/pull/32082)** | Scoped a NumPy dependency constraint to the TensorFlow CI job, preventing import-time `_tf_api_names` metadata failures during test collection while preserving other workflow environments. |
 | **[Apache NuttX Apps #4473](https://github.com/apache/nuttx-apps/pull/4473)** | Added a `fopencookie()` regression test with a constrained write callback that injects `EAGAIN` after partial progress and verifies byte-exact delivery on retry. |
 | **[SymPy #32022](https://github.com/sympy/sympy/pull/32022)** | Corrected `RegularPolygon.scale()` to transform the center around the reference point and preserve vertex traversal under negative uniform scaling through rotation adjustment. |
 | **[SymPy #32015](https://github.com/sympy/sympy/pull/32015)** | Removed tolerance-based zero classification from `Point.affine_rank()` and normalized retained floating-point coordinates to exact rationals before matrix rank evaluation. |
 | **[Apache NuttX #24113](https://github.com/apache/nuttx/pull/24113)** | Compacted the residual stdio buffer with `memmove()` and reset `fs_bufpos` after partial writes, preserving retry state across `fflush()` and `fclose()` failures. |
 | **[SymPy #31896](https://github.com/sympy/sympy/pull/31896)** | Reworked sweep-line pruning and rotating-calipers comparisons to use exact squared distances, with symbolic tie handling and preservation of original point representations. |
 
-| In review · 03 | Change |
+| In review · 04 | Change |
 | :--- | :--- |
-| **[SymPy #32082](https://github.com/sympy/sympy/pull/32082)** | Scoped a NumPy dependency constraint to the TensorFlow CI job, preventing import-time `_tf_api_names` metadata failures during test collection while preserving other workflow environments. |
+| **[SymPy #32121](https://github.com/sympy/sympy/pull/32121)** | stats\: Preserve evaluation hints in final doit calls for statistical functions |
+| **[Apache NuttX #24427](https://github.com/apache/nuttx/pull/24427)** | libc\/stdio\: Distinguish partial read errors from EOF in fread\(\)\. |
 | **[SymPy #32068](https://github.com/sympy/sympy/pull/32068)** | Extracted shared coordinate normalization and affine-rank helpers for `Point.is_concyclic()`, eliminating intermediate floating-point roundoff during coplanarity checks and matrix reduction. |
 | **[SymPy #31914](https://github.com/sympy/sympy/pull/31914)** | Introduced bounded algebraic-field selection in `heurisch` to solve coefficient systems over compact domains, retaining `EX` fallback when extension construction exceeds the degree limit. |
+
+| Drafts · 01 | Change |
+| :--- | :--- |
+| **[Apache NuttX Apps #4539](https://github.com/apache/nuttx-apps/pull/4539)** | testing\/libc\: Test fread\(\) retries after a partial read\. |
 
 <!-- prs:end -->
 
