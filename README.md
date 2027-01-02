@@ -38,8 +38,9 @@
 
 <!-- prs:start -->
 
-| Merged · 06 | Change |
+| Merged · 07 | Change |
 | :--- | :--- |
+| **[Apache NuttX #24427](https://github.com/apache/nuttx/pull/24427)** | libc\/stdio\: Distinguish partial read errors from EOF in fread\(\)\. |
 | **[SymPy #32082](https://github.com/sympy/sympy/pull/32082)** | Scoped a NumPy dependency constraint to the TensorFlow CI job, preventing import-time `_tf_api_names` metadata failures during test collection while preserving other workflow environments. |
 | **[Apache NuttX Apps #4473](https://github.com/apache/nuttx-apps/pull/4473)** | Added a `fopencookie()` regression test with a constrained write callback that injects `EAGAIN` after partial progress and verifies byte-exact delivery on retry. |
 | **[SymPy #32022](https://github.com/sympy/sympy/pull/32022)** | Corrected `RegularPolygon.scale()` to transform the center around the reference point and preserve vertex traversal under negative uniform scaling through rotation adjustment. |
@@ -52,15 +53,15 @@
 | **[Apache NuttX #24670](https://github.com/apache/nuttx/pull/24670)** | libc\/pthread\: Isolate wakeups between barrier rounds\. |
 | **[Apache NuttX #24622](https://github.com/apache/nuttx/pull/24622)** | libc\/pthread\: Add pthread_mutex_clocklock\(\) |
 | **[SymPy #32121](https://github.com/sympy/sympy/pull/32121)** | stats\: Preserve evaluation hints in final doit calls for statistical functions |
-| **[Apache NuttX #24427](https://github.com/apache/nuttx/pull/24427)** | libc\/stdio\: Distinguish partial read errors from EOF in fread\(\)\. |
+| **[Apache NuttX Apps #4539](https://github.com/apache/nuttx-apps/pull/4539)** | testing\/libc\: Test fread\(\) retries after a partial read\. |
 | **[SymPy #32068](https://github.com/sympy/sympy/pull/32068)** | Extracted shared coordinate normalization and affine-rank helpers for `Point.is_concyclic()`, eliminating intermediate floating-point roundoff during coplanarity checks and matrix reduction. |
 | **[SymPy #31914](https://github.com/sympy/sympy/pull/31914)** | Introduced bounded algebraic-field selection in `heurisch` to solve coefficient systems over compact domains, retaining `EX` fallback when extension construction exceeds the degree limit. |
 
 | Drafts · 03 | Change |
 | :--- | :--- |
+| **[Apache NuttX Apps #4602](https://github.com/apache/nuttx-apps/pull/4602)** | testing\/ostest\: Verify SIGEV_THREAD callback context and overlap |
 | **[Apache NuttX Apps #4584](https://github.com/apache/nuttx-apps/pull/4584)** | testing\/ostest\: Check barrier reuse during signal delivery\. |
 | **[Apache NuttX Apps #4569](https://github.com/apache/nuttx-apps/pull/4569)** | testing\/ostest\: Exercise pthread_mutex_clocklock\(\) |
-| **[Apache NuttX Apps #4539](https://github.com/apache/nuttx-apps/pull/4539)** | testing\/libc\: Test fread\(\) retries after a partial read\. |
 
 <!-- prs:end -->
 
